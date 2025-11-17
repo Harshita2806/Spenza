@@ -1,0 +1,56 @@
+/* StockPage.css */
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fadeInLeft { animation: fadeInLeft 1s ease forwards; }
+.animate-fadeInUp { animation: fadeInUp 1s ease forwards; }
+.animate-fadeInUp-delay-1 { animation: fadeInUp 1s ease forwards; animation-delay: 200ms; }
+.animate-fadeInUp-delay-2 { animation: fadeInUp 1s ease forwards; animation-delay: 400ms; }
+.animate-fadeInUp-delay-3 { animation: fadeInUp 1s ease forwards; animation-delay: 600ms; }
+
+.hero-text { animation: fadeInUp 1s ease forwards; opacity: 0; }
+.hero-text:nth-child(1) { animation-delay: 200ms; }
+.hero-text:nth-child(2) { animation-delay: 700ms; }
+.hero-text:nth-child(3) { animation-delay: 1200ms; }
+
+/* Form Border Animation */
+#form { --line-color: #06b6d4; }
+.b-line { position: absolute; background: var(--line-color); pointer-events: none; z-index: 50; border-radius: 2px; }
+.b-top { top: 0; left: 0; height: 2px; width: 0; transform-origin: left; }
+.b-right { top: 0; right: 0; width: 2px; height: 0; transform-origin: top; }
+.b-bottom { bottom: 0; right: 0; height: 2px; width: 0; transform-origin: right; }
+.b-left { bottom: 0; left: 0; width: 2px; height: 0; transform-origin: bottom; }
+
+#form.draw .b-top { width: 100%; transition: width 1.8s cubic-bezier(.2, .8, .2, 1) 0ms; }
+#form.draw .b-right { height: 100%; transition: height 1.8s cubic-bezier(.2, .8, .2, 1) 450ms; }
+#form.draw .b-bottom { width: 100%; transition: width 1.8s cubic-bezier(.2, .8, .2, 1) 900ms; }
+#form.draw .b-left { height: 100%; transition: height 1.8s cubic-bezier(.2, .8, .2, 1) 1350ms; }
+
+@keyframes formMorph {
+  0% { transform: scaleX(1) scaleY(1); }
+  50% { transform: scaleX(1.03) scaleY(0.97); }
+  100% { transform: scaleX(1.03) scaleY(0.97); }
+}
+
+#form.draw { animation: formMorph 1800ms ease-out forwards; }
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}

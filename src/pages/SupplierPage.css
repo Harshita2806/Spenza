@@ -1,0 +1,50 @@
+/* SupplierPage.css */
+
+/* === Softer Glowing heading for Supplier Management === */
+@keyframes glowingShadow {
+  0% {
+    text-shadow: 0 0 3px #00ffff, 0 0 6px #00ffff;
+  }
+  50% {
+    text-shadow: 0 0 8px #00ccff, 0 0 15px #00ccff;
+  }
+  100% {
+    text-shadow: 0 0 3px #00ffff, 0 0 6px #00ffff;
+  }
+}
+
+.glowing-heading {
+  animation: glowingShadow 2.5s ease-in-out infinite alternate;
+}
+
+/* === Subtle word fade animation === */
+@keyframes wordFade {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-wordFade {
+  animation: wordFade 0.6s ease-out forwards;
+}
+
+/* === Smooth fade-up animation === */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.8s ease-out forwards;
+}

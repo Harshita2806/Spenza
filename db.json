@@ -1,0 +1,226 @@
+{
+  "suppliers": [
+    {
+      "id": "75ef8d23-d623-4bd3-8f38-d66e33991987",
+      "name": "Diksha",
+      "contact": "9463639278",
+      "email": "vasujadiksha@gmail.com",
+      "gst": "5"
+    },
+    {
+      "id": "479cf70b-d32b-4298-a5bc-d32ec7190df3",
+      "name": "harman",
+      "contact": "9463639299",
+      "email": "diksha0132.becse24@chitkara.edu.in",
+      "gst": "6"
+    },
+    {
+      "id": "4d561cba-ea55-42b9-a24b-3ae7da22e3f9",
+      "name": "seema",
+      "contact": "9463639999",
+      "email": "vasujaseema@gmail.com",
+      "gst": "8"
+    },
+    {
+      "id": "4c0e6737-4cdf-4860-a578-ca37948fd3c4",
+      "name": "sahil vasuja",
+      "contact": "8054049378",
+      "email": "hello123@gmail.com",
+      "gst": "8",
+      "amountDue": 0
+    },
+    {
+      "id": "245a2852-b65b-44e1-b1bc-239ee03a4a69",
+      "name": "vinnet",
+      "contact": "9988012022",
+      "email": "hello123@gmail.com",
+      "gst": "8"
+    },
+    {
+      "id": "3d826c03-ce96-4c36-8a98-c6143bd7aa51",
+      "name": "Harshita",
+      "contact": "9463657570",
+      "email": "harshitajain5757@gmail.com",
+      "gst": "sfdc"
+    }
+  ],
+  "products": [
+    {
+      "id": "c36c83ef-c824-4584-8d7a-5de3acb6e3df",
+      "name": "rice",
+      "description": "",
+      "category": "food",
+      "quantity": 9,
+      "unit": "Kgs",
+      "sellingPrice": 110,
+      "costPrice": 80,
+      "gst": 18,
+      "supplierName": "Diksha",
+      "supplierContact": "9463639278",
+      "date": "2025-11-16",
+      "isPaid": false,
+      "paidAmount": 70.8
+    },
+    {
+      "id": "482fffea-819b-4c9c-8240-c9e313a6bdc9",
+      "name": "rice",
+      "description": "",
+      "category": "food",
+      "quantity": 4,
+      "unit": "Kgs",
+      "sellingPrice": 90,
+      "costPrice": 70,
+      "gst": 18,
+      "supplierName": "Diksha",
+      "supplierContact": "9463639278",
+      "date": "2025-11-16",
+      "isPaid": true,
+      "paidAmount": 82.6
+    },
+    {
+      "id": "c60f9c21-0c80-44f3-a591-5909274db148",
+      "name": "wheat",
+      "description": "",
+      "category": "food",
+      "quantity": 8,
+      "unit": "Kgs",
+      "sellingPrice": 100,
+      "costPrice": 200,
+      "gst": 18,
+      "supplierName": "harman",
+      "supplierContact": "9463639299",
+      "date": "2025-11-16",
+      "isPaid": true,
+      "paidAmount": 2360
+    },
+    {
+      "id": "dbed4f3d-df7f-4fb7-83c2-96c06f610625",
+      "name": "rice",
+      "description": "",
+      "category": "food",
+      "quantity": 1,
+      "unit": "Pieces",
+      "sellingPrice": 119.99,
+      "costPrice": 110,
+      "gst": 18,
+      "supplierName": "Diksha",
+      "supplierContact": "9463639278",
+      "date": "2025-11-16",
+      "isPaid": true,
+      "paidAmount": 129.8
+    },
+    {
+      "id": "53e50b8e-50bc-4275-a276-7861ec06cf7a",
+      "name": "cake",
+      "description": "",
+      "category": "sweets",
+      "quantity": 1,
+      "unit": "Pieces",
+      "sellingPrice": 50,
+      "costPrice": 30,
+      "gst": 18,
+      "supplierName": "sahil vasuja",
+      "supplierContact": "8054049378",
+      "date": "2025-11-16",
+      "isPaid": true,
+      "paidAmount": 35.4
+    },
+    {
+      "id": "86982aef-1f79-4cdf-9c5b-ef1bb58668ee",
+      "name": "pen",
+      "description": "",
+      "category": "stationery",
+      "quantity": 1,
+      "unit": "Pieces",
+      "sellingPrice": 35,
+      "costPrice": 30,
+      "gst": 8,
+      "supplierName": "Diksha",
+      "supplierContact": "9463639278",
+      "date": "2025-11-16",
+      "isPaid": true,
+      "paidAmount": 32.4
+    },
+    {
+      "id": "66c2ecff-d886-41d5-89eb-a16cea68264e",
+      "name": "sugar",
+      "description": "",
+      "category": "rasan",
+      "quantity": 1,
+      "unit": "Pieces",
+      "sellingPrice": 80,
+      "costPrice": 50,
+      "gst": 18,
+      "supplierName": "vinnet",
+      "supplierContact": "9988012022",
+      "date": "2025-11-16",
+      "isPaid": true,
+      "paidAmount": 59
+    },
+    {
+      "id": "7b00fbc2-286b-4789-8c41-8c0e7d3f756e",
+      "name": "Apple",
+      "description": "A tasty red fruit",
+      "category": "Fruit",
+      "quantity": 0,
+      "unit": "Pieces",
+      "sellingPrice": 12,
+      "costPrice": 11,
+      "gst": 18,
+      "supplierName": "Ramesh",
+      "supplierContact": "2342342340",
+      "date": "2025-11-17",
+      "isPaid": true,
+      "paidAmount": 12.979999999999999
+    }
+  ],
+  "invoices": [
+    {
+      "id": "3fd6",
+      "invoiceNo": "25",
+      "invoiceDate": "2025-11-16",
+      "clientName": "ramesh",
+      "clientEmail": "rameshkumar@gmail.com",
+      "items": [
+        {
+          "itemId": 1763303216096,
+          "name": "",
+          "qty": 1,
+          "price": 0,
+          "total": 0,
+          "stockId": null,
+          "maxStock": null
+        },
+        {
+          "itemId": 1763303239210,
+          "name": "wheat",
+          "qty": "3",
+          "price": 100,
+          "total": 300,
+          "stockId": "c60f9c21-0c80-44f3-a591-5909274db148",
+          "maxStock": 11
+        }
+      ],
+      "total": 300
+    },
+    {
+      "id": "3a88",
+      "invoiceNo": "123",
+      "invoiceDate": "2025-11-17",
+      "clientName": "Ram",
+      "clientEmail": "harshitajain5757@gmail.com",
+      "items": [
+        {
+          "itemId": 1763370575435,
+          "name": "Apple",
+          "qty": 1,
+          "price": 12,
+          "total": 12,
+          "stockId": "7b00fbc2-286b-4789-8c41-8c0e7d3f756e",
+          "maxStock": 1
+        }
+      ],
+      "total": 12
+    }
+  ]
+}

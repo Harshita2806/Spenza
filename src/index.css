@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.chart-title {
+  text-shadow: 0 0 10px cyan;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', sans-serif;
+}
+
+
+
+/* src/index.css */
+
+body {
+    /* From 1_Login.html */
+    background: linear-gradient(to bottom, #000000, #021b21, #000000);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* From 7_Report.html */
+    color: white;
+     min-height: 100vh;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+/* You can also add other global styles here, like 'glassmorphism' */
+.glassmorphism {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
